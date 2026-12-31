@@ -12,6 +12,10 @@ I'm a second-year Robotics and Artificial Intelligence student at the University
 
 The mosquito detector is part of a bigger idea: a small drone that hunts mosquitoes, with a base that swaps its battery automatically. It's designed and simulated so far, not built yet.
 
+## Open source
+
+- Fixed a settings bug in [Taskdesk](https://github.com/dreamshiftdev/dreamshift), an open-source AI agent app ([merged pull request](https://github.com/dreamshiftdev/dreamshift/pull/2960)).
+
 ## What I work with
 
 - **Programming:** Python, JavaScript, HTML/CSS
